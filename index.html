@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>エクラ株式会社 | éclat Inc. — 日本初のブライズメイドドレス専門店</title>
+<meta name="description" content="エクラ株式会社は、2008年に日本で初めてブライズメイド文化を輸入・普及させたブライズメイドドレス専門店です。小さなウェディングドレスショップから始まった親子二代の物語。Alo Lore(フラ・タヒチアン ステージ衣装)も運営。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Zen+Old+Mincho:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        ivory:    '#faf8f4',
+        cream:    '#f4f0e8',
+        champagne:'#c8a96a',
+        'champagne-dark': '#a98946',
+        charcoal: '#3a3733',
+        stone2:   '#8c857a',
+      },
+      fontFamily: {
+        serif:  ['"Cormorant Garamond"', '"Zen Old Mincho"', 'serif'],
+        mincho: ['"Zen Old Mincho"', 'serif'],
+        sans:   ['"Noto Sans JP"', 'sans-serif'],
+      },
+      letterSpacing: {
+        widest2: '0.3em',
+      },
+    }
+  }
+}
+</script>
+<style>
+  body { font-feature-settings: "palt"; }
+  .reveal { opacity: 0; transform: translateY(28px); transition: opacity 1s cubic-bezier(.22,.61,.36,1), transform 1s cubic-bezier(.22,.61,.36,1); }
+  .reveal.is-visible { opacity: 1; transform: none; }
+  .reveal-delay-1 { transition-delay: .15s; }
+  .reveal-delay-2 { transition-delay: .3s; }
+  .reveal-delay-3 { transition-delay: .45s; }
+  .img-zoom img { transition: transform 1.2s cubic-bezier(.22,.61,.36,1); }
+  .img-zoom:hover img { transform: scale(1.05); }
+  .card-lift { transition: transform .5s cubic-bezier(.22,.61,.36,1), box-shadow .5s cubic-bezier(.22,.61,.36,1); }
+  .card-lift:hover { transform: translateY(-6px); box-shadow: 0 24px 48px -20px rgba(58,55,51,.25); }
+  .hero-img { animation: heroZoom 14s ease-out forwards; }
+  @keyframes heroZoom { from { transform: scale(1.08); } to { transform: scale(1); } }
+  .gold-line::after { content:""; display:block; width:3.5rem; height:1px; background:#c8a96a; margin:1.25rem auto 0; }
+  .gold-line-left::after { content:""; display:block; width:3.5rem; height:1px; background:#c8a96a; margin-top:1.25rem; }
+  #site-header.at-top a { color: rgba(250,248,244,.92); }
+  #site-header.at-top a.contact-btn { border-color: rgba(250,248,244,.6); color: #faf8f4; }
+  #site-header.at-top a.contact-btn:hover { background: #faf8f4; color: #3a3733; }
+  .hero-text { text-shadow: 0 1px 24px rgba(0,0,0,.45), 0 1px 6px rgba(0,0,0,.3); }
+</style>
+</head>
+<body class="bg-ivory text-charcoal font-sans font-light leading-relaxed antialiased">
+
+<!-- ===== Header ===== -->
+<header id="site-header" class="fixed inset-x-0 top-0 z-50 transition-all duration-500">
+  <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
+    <a href="#top" class="font-serif text-2xl tracking-[0.25em] text-charcoal">éclat<span class="ml-2 align-middle text-[0.55rem] tracking-widest2 text-stone2 font-sans">ECLAT INC.</span></a>
+    <nav class="hidden items-center gap-8 text-xs tracking-widest2 text-charcoal md:flex">
+      <a href="#story" class="transition-colors hover:text-champagne-dark">STORY</a>
+      <a href="#philosophy" class="transition-colors hover:text-champagne-dark">PHILOSOPHY</a>
+      <a href="#brands" class="transition-colors hover:text-champagne-dark">BRANDS</a>
+      <a href="#services" class="transition-colors hover:text-champagne-dark">SERVICES</a>
+      <a href="#news" class="transition-colors hover:text-champagne-dark">NEWS</a>
+      <a href="#contact" class="contact-btn border border-champagne px-4 py-2 text-champagne-dark transition-colors hover:bg-champagne hover:text-white">CONTACT</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<section id="top" class="relative flex h-[92vh] min-h-[560px] items-center justify-center overflow-hidden">
+  <!-- 差し替え: メインビジュアル(ドレス・サロン等のブランド写真を推奨) -->
+  <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=2000&q=80" alt="手を取り合う新郎新婦" class="hero-img absolute inset-0 h-full w-full object-cover">
+  <div class="absolute inset-0 bg-gradient-to-b from-black/30 via-black/20 to-ivory/95"></div>
+  <div class="hero-text relative px-6 text-center text-white">
+    <p class="reveal font-serif text-sm tracking-widest2 opacity-90 md:text-base">JAPAN'S FIRST BRIDESMAID DRESS STORE — SINCE 2008</p>
+    <h1 class="reveal reveal-delay-1 mt-6 font-mincho text-[1.45rem] leading-relaxed tracking-[0.06em] md:text-6xl md:leading-snug md:tracking-[0.12em]">日本のブライズメイド文化は、<br>ここから始まりました。</h1>
+    <p class="reveal reveal-delay-2 mt-8 text-sm leading-loose tracking-[0.12em] text-white/95 md:text-base"><span class="inline-block">エクラは、日本で初めて</span><span class="inline-block">ブライズメイド文化を届けた</span><span class="inline-block">ドレス専門店。</span><br><span class="inline-block">2008年から、</span><span class="inline-block">花嫁の隣で輝く人たちのドレスを</span><span class="inline-block">つくり続けています。</span></p>
+  </div>
+  <a href="#story" class="absolute bottom-8 left-1/2 -translate-x-1/2 text-[0.65rem] tracking-widest2 text-charcoal/70">SCROLL<span class="mx-auto mt-2 block h-8 w-px animate-pulse bg-charcoal/50"></span></a>
+</section>
+
+<!-- ===== Pioneer Statement ===== -->
+<section class="border-b border-charcoal/10 py-20 md:py-24">
+  <div class="mx-auto max-w-4xl px-6 text-center">
+    <p class="reveal font-mincho text-xl leading-loose tracking-wider md:text-3xl md:leading-relaxed">
+      <span class="inline-block">わたしたちは、</span><span class="inline-block">ブライズメイドという文化を</span><br class="hidden md:block">
+      <span class="inline-block">日本で初めて輸入し、</span><span class="inline-block">広めてきた<span class="text-champagne-dark">第一人者</span>です。</span>
+    </p>
+    <div class="reveal reveal-delay-1 mx-auto mt-14 grid max-w-3xl grid-cols-1 gap-10 md:grid-cols-3">
+      <div>
+        <p class="font-serif text-4xl tracking-wider text-champagne-dark md:text-5xl">2008</p>
+        <p class="mt-3 text-sm tracking-widest text-stone2">ブライズメイドドレス専門店として</p>
+      </div>
+      <div>
+        <p class="font-serif text-4xl tracking-wider text-champagne-dark md:text-5xl">日本初</p>
+        <p class="mt-3 text-sm tracking-widest text-stone2">ブライズメイド文化のパイオニア</p>
+      </div>
+      <div>
+        <p class="font-serif text-4xl tracking-wider text-champagne-dark md:text-5xl">二代</p>
+        <p class="mt-3 text-sm tracking-widest text-stone2">親から子へ、受け継がれる想い</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Our Story ===== -->
+<section id="story" class="py-24 md:py-32">
+  <div class="mx-auto max-w-6xl px-6">
+    <div class="reveal text-center">
+      <h2 class="gold-line font-serif text-4xl tracking-[0.2em] md:text-5xl">Our Story</h2>
+      <p class="mt-5 text-sm tracking-widest2 text-stone2">親子二代、ドレスとともに歩んだ物語</p>
+    </div>
+
+    <p class="reveal mx-auto mt-14 max-w-2xl text-center font-mincho text-lg leading-loose tracking-wider md:text-xl">
+      éclat(エクラ)——フランス語で「輝き」。<br>
+      <span class="inline-block">始まりは、</span><span class="inline-block">小さなウェディングドレスのお店。</span><br>
+      <span class="inline-block">そこから、</span><span class="inline-block">日本にまだなかった</span><span class="inline-block">「ブライズメイド」という文化を</span><span class="inline-block">輸入し、根づかせるまで。</span><br>
+      <span class="inline-block">これは、親から子へと</span><span class="inline-block">受け継がれた物語です。</span>
+    </p>
+
+    <!-- 第1章 町田 -->
+    <div class="mt-24 grid items-center gap-10 md:grid-cols-2 md:gap-16">
+      <div class="reveal img-zoom overflow-hidden">
+        <!-- 差し替え: 先代の町田のお店の写真・当時の家族写真 -->
+        <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=1200&q=80" alt="はじまりのウェディングショップ" class="aspect-[4/3] w-full object-cover">
+      </div>
+      <div class="reveal reveal-delay-1">
+        <p class="font-serif text-sm tracking-widest2 text-champagne-dark">CHAPTER 01 — MACHIDA</p>
+        <h3 class="gold-line-left mt-4 font-mincho text-2xl leading-relaxed tracking-wider md:text-3xl">はじまりは、町田の<br>小さなウェディングドレスショップ</h3>
+        <p class="mt-8 text-base leading-loose text-charcoal/85">
+          物語は、東京・町田の小さなウェディングドレスショップから始まりました。一着一着のドレスを丁寧に選び、花嫁とそのご家族の緊張と喜びに、すぐそばで寄り添う——そんな日々の積み重ねが、わたしたちの原点です。
+        </p>
+        <p class="mt-5 text-base leading-loose text-charcoal/85">
+          「ドレスを売る」のではなく、「その人の一日を仕立てる」。この店で育った価値観は、いまもエクラのすべての仕事の底に流れています。
+        </p>
+        <!-- ここに先代の時代の年代・エピソードを追記できます -->
+      </div>
+    </div>
+
+    <!-- 第2章 銀座 -->
+    <div class="mt-24 grid items-center gap-10 md:grid-cols-2 md:gap-16">
+      <div class="reveal reveal-delay-1 order-2 md:order-1">
+        <p class="font-serif text-sm tracking-widest2 text-champagne-dark">CHAPTER 02 — GINZA</p>
+        <h3 class="gold-line-left mt-4 font-mincho text-2xl leading-relaxed tracking-wider md:text-3xl">銀座へ。そして、<br>ブライズメイドとの出会い</h3>
+        <p class="mt-8 text-base leading-loose text-charcoal/85">
+          やがて舞台は銀座へ。世界中の美しいものが行き交う街で、より多くの花嫁と出会い、素材、シルエット、「似合う」ということの奥深さを学びました。
+        </p>
+        <p class="mt-5 text-base leading-loose text-charcoal/85">
+          そして出会ったのが、海外の結婚式で花嫁の隣に立つ「ブライズメイド」という文化。お揃いのドレスをまとった友人たちが、花嫁の一日を一緒に輝かせる——まだ日本にはなかったこの美しい習慣を、日本の結婚式に届けたい。その想いが、エクラの新しい章を開きました。
+        </p>
+        <!-- ここに銀座時代の年代・エピソードを追記できます -->
+      </div>
+      <div class="reveal order-1 img-zoom overflow-hidden md:order-2">
+        <!-- 差し替え: 銀座店の写真 -->
+        <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=1200&q=80" alt="銀座のブティック" class="aspect-[4/3] w-full object-cover">
+      </div>
+    </div>
+
+    <!-- 第3章 白金台 -->
+    <div class="mt-24 grid items-center gap-10 md:grid-cols-2 md:gap-16">
+      <div class="reveal img-zoom overflow-hidden">
+        <!-- 差し替え: 白金台サロンの写真 -->
+        <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=1200&q=80" alt="ドレスをまとう女性" class="aspect-[4/3] w-full object-cover">
+      </div>
+      <div class="reveal reveal-delay-1">
+        <p class="font-serif text-sm tracking-widest2 text-champagne-dark">CHAPTER 03 — SHIROKANEDAI</p>
+        <h3 class="gold-line-left mt-4 font-mincho text-2xl leading-relaxed tracking-wider md:text-3xl">日本初の専門店として。<br>文化を、白金台から</h3>
+        <p class="mt-8 text-base leading-loose text-charcoal/85">
+          想いは親から子へ。バトンを受け取った二代目のReiは、2008年、日本で初めてのブライズメイドドレス専門店「エクラ」を立ち上げました。誰もこの言葉を知らなかった頃から、一組ずつの結婚式にブライズメイドを提案し続け、この文化を日本に根づかせてきた第一人者です。
+        </p>
+        <p class="mt-5 text-base leading-loose text-charcoal/85">
+          現在は白金台のサロンを拠点に、ブライズメイドドレス専門店「エクラ」、そしてフラ・タヒチアンのステージ衣装を届ける「Alo Lore」へと、寄り添う舞台を広げています。二代にわたって変わらないのは、ただひとつ。すべての想いに、丁寧に応えること。
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Our Philosophy ===== -->
+<section id="philosophy" class="bg-cream py-24 md:py-32">
+  <div class="mx-auto max-w-6xl px-6">
+    <div class="reveal text-center">
+      <h2 class="gold-line font-serif text-4xl tracking-[0.2em] md:text-5xl">Our Philosophy</h2>
+      <p class="mt-5 text-sm tracking-widest2 text-stone2">わたしたちが大切にしていること</p>
+    </div>
+    <div class="mt-16 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+      <div class="reveal card-lift bg-white p-8 text-center">
+        <p class="font-serif text-3xl text-champagne">01</p>
+        <h3 class="mt-4 font-mincho text-xl tracking-wider">手の届くエレガンス</h3>
+        <p class="mt-4 text-sm leading-loose text-charcoal/80">美しさは、特別な人だけのものではありません。インフィニティドレス8,800円〜。レンタルよりも身近に、妥協のない一着を。</p>
+      </div>
+      <div class="reveal reveal-delay-1 card-lift bg-white p-8 text-center">
+        <p class="font-serif text-3xl text-champagne">02</p>
+        <h3 class="mt-4 font-mincho text-xl tracking-wider">一人ひとりに寄り添う</h3>
+        <p class="mt-4 text-sm leading-loose text-charcoal/80">体型も、好みも、当日への想いも、一人ひとり違うから。セミオーダーからフルオーダーまで、その人のための答えを一緒に探します。</p>
+      </div>
+      <div class="reveal reveal-delay-2 card-lift bg-white p-8 text-center">
+        <p class="font-serif text-3xl text-champagne">03</p>
+        <h3 class="mt-4 font-mincho text-xl tracking-wider">確かな品質</h3>
+        <p class="mt-4 text-sm leading-loose text-charcoal/80">2008年から積み重ねてきた経験と、素材・縫製へのこだわり。写真に残る一日だからこそ、細部まで美しく。</p>
+      </div>
+      <div class="reveal reveal-delay-3 card-lift bg-white p-8 text-center">
+        <p class="font-serif text-3xl text-champagne">04</p>
+        <h3 class="mt-4 font-mincho text-xl tracking-wider">文化を根づかせる</h3>
+        <p class="mt-4 text-sm leading-loose text-charcoal/80">日本で初めてブライズメイド文化を輸入した専門店として、この美しい習慣を結婚式の「あたりまえ」にしていきます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Our Brands ===== -->
+<section id="brands" class="py-24 md:py-32">
+  <div class="mx-auto max-w-6xl px-6">
+    <div class="reveal text-center">
+      <h2 class="gold-line font-serif text-4xl tracking-[0.2em] md:text-5xl">Our Brands</h2>
+      <p class="mt-5 text-sm tracking-widest2 text-stone2">エクラが運営するブランド &amp; ストア</p>
+    </div>
+    <div class="mt-16 grid gap-8 md:grid-cols-3">
+
+      <!-- Bridesmaids.jp -->
+      <a href="https://bridesmaids.jp" target="_blank" rel="noopener" class="reveal card-lift group block bg-white">
+        <div class="img-zoom overflow-hidden">
+          <!-- 差し替え: Bridesmaids.jp のブランド写真 -->
+          <img src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=1000&q=80" alt="ブライズメイドドレス専門店エクラ" class="aspect-[4/3] w-full object-cover">
+        </div>
+        <div class="p-8">
+          <p class="font-serif text-xs tracking-widest2 text-champagne-dark">BRAND SITE</p>
+          <h3 class="mt-3 font-mincho text-2xl tracking-wider">Bridesmaids.jp</h3>
+          <p class="mt-4 text-sm leading-loose text-charcoal/80">日本初のブライズメイドドレス専門店「エクラ」の公式サイト。ドレスの選び方から当日のコーディネートまで、花嫁の隣に立つ人のための情報をお届けします。</p>
+          <p class="mt-6 inline-flex items-center gap-2 border-b border-champagne pb-1 text-xs tracking-widest2 text-champagne-dark transition-all group-hover:gap-4">サイトを見る <span aria-hidden="true">→</span></p>
+        </div>
+      </a>
+
+      <!-- Online Shop -->
+      <a href="https://shop.bridesmaids.jp" target="_blank" rel="noopener" class="reveal reveal-delay-1 card-lift group block bg-white">
+        <div class="img-zoom overflow-hidden">
+          <!-- 差し替え: オンラインショップの商品写真 -->
+          <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=1000&q=80" alt="Bridesmaids オンラインショップ" class="aspect-[4/3] w-full object-cover">
+        </div>
+        <div class="p-8">
+          <p class="font-serif text-xs tracking-widest2 text-champagne-dark">ONLINE SHOP</p>
+          <h3 class="mt-3 font-mincho text-2xl tracking-wider">Bridesmaids オンラインショップ</h3>
+          <p class="mt-4 text-sm leading-loose text-charcoal/80">インフィニティドレス、サテンドレス、フルオーダードレスまで。手の届く価格の美しいドレスを、公式オンラインショップからお届けします。</p>
+          <p class="mt-6 inline-flex items-center gap-2 border-b border-champagne pb-1 text-xs tracking-widest2 text-champagne-dark transition-all group-hover:gap-4">サイトを見る <span aria-hidden="true">→</span></p>
+        </div>
+      </a>
+
+      <!-- Alo Lore -->
+      <a href="https://alolore.shop" target="_blank" rel="noopener" class="reveal reveal-delay-2 card-lift group block bg-white">
+        <div class="img-zoom overflow-hidden">
+          <!-- 差し替え: Alo Lore の衣装写真 -->
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=80" alt="Alo Lore(アロ・ローレ)" class="aspect-[4/3] w-full object-cover">
+        </div>
+        <div class="p-8">
+          <p class="font-serif text-xs tracking-widest2 text-champagne-dark">STAGE COSTUME</p>
+          <h3 class="mt-3 font-mincho text-2xl tracking-wider">Alo Lore(アロ・ローレ)</h3>
+          <p class="mt-4 text-sm leading-loose text-charcoal/80">フラダンス・タヒチアン・ステージ衣装の専門オンラインショップ。踊る人の輝く瞬間のために、既製から一点ものまでご用意しています。</p>
+          <p class="mt-6 inline-flex items-center gap-2 border-b border-champagne pb-1 text-xs tracking-widest2 text-champagne-dark transition-all group-hover:gap-4">サイトを見る <span aria-hidden="true">→</span></p>
+        </div>
+      </a>
+    </div>
+
+    <!-- Follow Us -->
+    <div class="reveal mt-24 text-center">
+      <h3 class="font-serif text-2xl tracking-[0.25em]">Follow Us</h3>
+      <p class="mt-3 text-xs tracking-widest2 text-stone2">日々の新作・コーディネート・ものづくりの裏側を発信しています</p>
+      <div class="mx-auto mt-10 grid max-w-3xl grid-cols-2 gap-4 md:grid-cols-4">
+        <a href="https://www.instagram.com/bridesmaids.jp/" target="_blank" rel="noopener" class="card-lift group border border-charcoal/10 bg-white px-4 py-6">
+          <svg class="mx-auto h-5 w-5 text-charcoal transition-colors group-hover:text-champagne-dark" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg>
+          <p class="mt-3 text-[0.7rem] tracking-widest text-stone2">INSTAGRAM</p>
+          <p class="mt-1 text-sm">@bridesmaids.jp</p>
+        </a>
+        <a href="https://www.instagram.com/alo_lore.dress/" target="_blank" rel="noopener" class="card-lift group border border-charcoal/10 bg-white px-4 py-6">
+          <svg class="mx-auto h-5 w-5 text-charcoal transition-colors group-hover:text-champagne-dark" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg>
+          <p class="mt-3 text-[0.7rem] tracking-widest text-stone2">INSTAGRAM</p>
+          <p class="mt-1 text-sm">@alo_lore.dress</p>
+        </a>
+        <a href="https://note.com/bridesmaid" target="_blank" rel="noopener" class="card-lift group border border-charcoal/10 bg-white px-4 py-6">
+          <p class="mx-auto flex h-5 items-center justify-center font-serif text-base italic text-charcoal transition-colors group-hover:text-champagne-dark">note</p>
+          <p class="mt-3 text-[0.7rem] tracking-widest text-stone2">NOTE</p>
+          <p class="mt-1 text-sm">Rei＠ドレス販売</p>
+        </a>
+        <a href="https://x.com/eclatwedding" target="_blank" rel="noopener" class="card-lift group border border-charcoal/10 bg-white px-4 py-6">
+          <p class="mx-auto flex h-5 items-center justify-center font-serif text-base font-semibold text-charcoal transition-colors group-hover:text-champagne-dark">𝕏</p>
+          <p class="mt-3 text-[0.7rem] tracking-widest text-stone2">X</p>
+          <p class="mt-1 text-sm">@eclatwedding</p>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Services ===== -->
+<section id="services" class="bg-cream py-24 md:py-32">
+  <div class="mx-auto max-w-6xl px-6">
+    <div class="reveal text-center">
+      <h2 class="gold-line font-serif text-4xl tracking-[0.2em] md:text-5xl">Collection &amp; Services</h2>
+      <p class="mt-5 text-sm tracking-widest2 text-stone2">事業内容</p>
+    </div>
+    <div class="mt-16 grid gap-px overflow-hidden border border-charcoal/10 bg-charcoal/10 md:grid-cols-2">
+      <div class="reveal bg-ivory p-10">
+        <p class="font-serif text-xs tracking-widest2 text-champagne-dark">01</p>
+        <h3 class="mt-3 font-mincho text-xl tracking-wider">ブライズメイドドレスの企画・販売</h3>
+        <p class="mt-4 text-sm leading-loose text-charcoal/80">日本初の専門店として、ブライズメイドドレスを企画からお届けまで一貫して。インフィニティドレス 8,800円〜、サテンドレス 19,800円〜。</p>
+      </div>
+      <div class="reveal reveal-delay-1 bg-ivory p-10">
+        <p class="font-serif text-xs tracking-widest2 text-champagne-dark">02</p>
+        <h3 class="mt-3 font-mincho text-xl tracking-wider">フルオーダー・セミオーダー</h3>
+        <p class="mt-4 text-sm leading-loose text-charcoal/80">サイズもデザインも思いのままに仕立てるフルオーダードレス(38,900円〜)。世界に一着の、その人だけのドレスをつくります。</p>
+      </div>
+      <div class="reveal bg-ivory p-10">
+        <p class="font-serif text-xs tracking-widest2 text-champagne-dark">03</p>
+        <h3 class="mt-3 font-mincho text-xl tracking-wider">フラ・タヒチアン ステージ衣装</h3>
+        <p class="mt-4 text-sm leading-loose text-charcoal/80">Alo Lore(アロ・ローレ)として、フラダンス・タヒチアンダンスのステージ衣装を制作・販売。舞台の上の輝きをお手伝いします。</p>
+      </div>
+      <div class="reveal reveal-delay-1 bg-ivory p-10">
+        <p class="font-serif text-xs tracking-widest2 text-champagne-dark">04</p>
+        <h3 class="mt-3 font-mincho text-xl tracking-wider">白金台サロン</h3>
+        <p class="mt-4 text-sm leading-loose text-charcoal/80">ご試着・ご相談いただける白金台のサロン。時間単位のレンタルや撮影スペースとしてのご利用も承っています(事前予約制)。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== News ===== -->
+<section id="news" class="py-24 md:py-32">
+  <div class="mx-auto max-w-3xl px-6">
+    <div class="reveal text-center">
+      <h2 class="gold-line font-serif text-4xl tracking-[0.2em] md:text-5xl">News</h2>
+      <p class="mt-5 text-sm tracking-widest2 text-stone2">お知らせ</p>
+    </div>
+    <!-- 差し替え: 実際のお知らせに更新してください -->
+    <ul class="reveal mt-14 divide-y divide-charcoal/10 border-y border-charcoal/10">
+      <li><a href="#" class="group flex flex-col gap-1 px-2 py-6 transition-colors hover:bg-cream md:flex-row md:items-center md:gap-8">
+        <time class="font-serif text-sm tracking-widest text-stone2">2026.06.20</time>
+        <p class="text-base tracking-wider transition-colors group-hover:text-champagne-dark">コーポレートサイトを公開しました。</p>
+      </a></li>
+      <li><a href="#" class="group flex flex-col gap-1 px-2 py-6 transition-colors hover:bg-cream md:flex-row md:items-center md:gap-8">
+        <time class="font-serif text-sm tracking-widest text-stone2">2026.06.01</time>
+        <p class="text-base tracking-wider transition-colors group-hover:text-champagne-dark">Alo Lore 夏の新作ステージ衣装のご案内。</p>
+      </a></li>
+      <li><a href="#" class="group flex flex-col gap-1 px-2 py-6 transition-colors hover:bg-cream md:flex-row md:items-center md:gap-8">
+        <time class="font-serif text-sm tracking-widest text-stone2">2026.05.15</time>
+        <p class="text-base tracking-wider transition-colors group-hover:text-champagne-dark">白金台サロンのご予約について。</p>
+      </a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== Contact ===== -->
+<section id="contact" class="relative overflow-hidden bg-charcoal py-24 text-ivory md:py-32">
+  <div class="relative mx-auto max-w-3xl px-6 text-center">
+    <div class="reveal">
+      <h2 class="font-serif text-4xl tracking-[0.2em] md:text-5xl">Contact</h2>
+      <p class="mt-5 text-sm tracking-widest2 text-ivory/60">お問い合わせ</p>
+    </div>
+    <p class="reveal mt-10 text-base leading-loose text-ivory/85">
+      ドレスのご相談、サロンのご予約、お取引・取材のご依頼など、<br class="hidden md:block">どうぞお気軽にお問い合わせください。
+    </p>
+    <div class="reveal mt-12 flex flex-col items-center justify-center gap-4 md:flex-row">
+      <a href="mailto:contact@e-clat.jp" class="w-full border border-champagne px-10 py-4 text-xs tracking-widest2 text-champagne transition-colors hover:bg-champagne hover:text-charcoal md:w-auto">MAIL — contact@e-clat.jp</a>
+      <a href="https://page.line.me/bridesmaid" target="_blank" rel="noopener" class="w-full border border-ivory/40 px-10 py-4 text-xs tracking-widest2 text-ivory transition-colors hover:bg-ivory hover:text-charcoal md:w-auto">LINE公式アカウント</a>
+    </div>
+    <p class="reveal mt-12 text-sm leading-loose tracking-widest text-ivory/50">
+      éclat salon — 東京・白金台(ご来店は事前予約制)
+    </p>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="bg-charcoal py-10 text-center text-ivory/50">
+  <p class="font-serif text-lg tracking-[0.3em] text-ivory/80">éclat</p>
+  <nav class="mt-5 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-[0.7rem] tracking-widest2">
+    <a href="https://bridesmaids.jp" target="_blank" rel="noopener" class="transition-colors hover:text-champagne">BRIDESMAIDS.JP</a>
+    <a href="https://shop.bridesmaids.jp" target="_blank" rel="noopener" class="transition-colors hover:text-champagne">ONLINE SHOP</a>
+    <a href="https://alolore.shop" target="_blank" rel="noopener" class="transition-colors hover:text-champagne">ALO LORE</a>
+    <a href="https://note.com/bridesmaid" target="_blank" rel="noopener" class="transition-colors hover:text-champagne">NOTE</a>
+    <a href="https://x.com/eclatwedding" target="_blank" rel="noopener" class="transition-colors hover:text-champagne">X</a>
+  </nav>
+  <p class="mt-6 text-[0.7rem] tracking-widest">&copy; 2026 éclat Inc. — エクラ株式会社</p>
+</footer>
+
+<script>
+// スクロールで現れるフェードアップ
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((e) => {
+    if (e.isIntersecting) {
+      e.target.classList.add('is-visible');
+      observer.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+// ヘッダー: スクロールで白背景に
+const header = document.getElementById('site-header');
+const onScroll = () => {
+  if (window.scrollY > 40) {
+    header.classList.add('bg-ivory/95', 'shadow-sm', 'backdrop-blur');
+    header.classList.remove('at-top');
+  } else {
+    header.classList.remove('bg-ivory/95', 'shadow-sm', 'backdrop-blur');
+    header.classList.add('at-top');
+  }
+};
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+</script>
+</body>
+</html>
